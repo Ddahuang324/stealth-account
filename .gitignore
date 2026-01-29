@@ -1,0 +1,71 @@
+# Rust 编译输出
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo 锁文件 (库项目通常不提交，二进制项目可以提交)
+# Cargo.lock
+
+# 构建产物
+debug/
+release/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 环境配置文件
+.env
+.env.local
+.env.*.local
+config.local.yaml
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志文件
+*.log
+logs/
+
+# 测试覆盖率
+tarpaulin-report.html
+cobertura.xml
+
+# 文档生成
+/target/doc/
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# Claude 相关文件
+.claude/
+*.claude
+
+# 文档文件 (根据需要调整)
+doc
+
+# 敏感信息
+secrets/
+credentials/
+*.key
+*.pem
+
+# 代理配置 (可能包含敏感信息)
+proxies.txt
+proxies.json
+
+# 账号数据 (敏感信息)
+accounts.db
+accounts.json
